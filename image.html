@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Tools - Toolery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script src="Script.js"></script>
+
+    <header>
+        <a href="index.html" class="logo">Toolery</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pdf.html">PDF</a>
+            <a href="image.html">Image</a>
+            <a href="ai.html">AI</a>
+            <a href="PPT.html">PPT</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+
+    <main class="container">
+        <section class="section">
+            <h1>Image Tools</h1>
+            <p>Simple tools for editing and processing images.</p>
+
+            <div class="grid">
+
+                <div class="form-box" id="background">
+                    <h2>Remove Background</h2>
+                    <p>Choose an image to remove its background.</p>
+                    <div class="file-box">
+                        <input type="file" accept="image/*">
+                    </div>
+                    <button class="button">Remove Background</button>
+                </div>
+
+                <div class="form-box" id="ocr">
+                    <h2>OCR</h2>
+                    <p>Extract text from an image.</p>
+                    <label>Image</label>
+                    <input type="file" accept="image/*">
+
+                    <label>Language</label>
+                    <select>
+                        <option>English</option>
+                        <option>Hindi</option>
+                        <option>Gujarati</option>
+                    </select>
+
+                    <br><br>
+                    <button class="button">Extract Text</button>
+                </div>
+
+                <div class="form-box">
+                    <h2>Compress Image</h2>
+                    <p>Reduce the size of an image.</p>
+                    <label>Image</label>
+                    <input type="file" accept="image/*">
+                    <label>Quality</label>
+                    <input type="range" min="10" max="100" value="80">
+                    <br><br>
+                    <button class="button">Compress</button>
+                </div>
+
+                <div class="form-box">
+                    <h2>Resize Image</h2>
+                    <p>Change image width and height.</p>
+                    <label>Image</label>
+                    <input type="file" accept="image/*">
+                    <label>Width</label>
+                    <input type="number" placeholder="1200">
+                    <label>Height</label>
+                    <input type="number" placeholder="800">
+                    <br><br>
+                    <button class="button">Resize Image</button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>

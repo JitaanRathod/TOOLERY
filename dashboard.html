@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Toolery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script src="Script.js"></script>
+
+    <header>
+        <a href="index.html" class="logo">Toolery</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pdf.html">PDF</a>
+            <a href="image.html">Image</a>
+            <a href="ai.html">AI</a>
+            <a href="PPT.html">PPT</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+
+    <main class="container">
+        <div class="dashboard">
+
+            <div class="sidebar">
+                <h3>User Panel</h3>
+                <a href="dashboard.html">🏠 Home</a>
+                <a href="#files">📂 My Files</a>
+                <a href="#history">📜 History</a>
+                <a href="#favorites">⭐ Favorites</a>
+                <a href="ai.html">🤖 AI Chat</a>
+                <a href="settings.html">⚙ Settings</a>
+            </div>
+
+            <div class="dashboard-content">
+                <h1>Dashboard</h1>
+                <p>Manage your files and activities.</p>
+
+                <div class="stats">
+                    <div class="stat">Files<strong>24</strong></div>
+                    <div class="stat">Processed<strong>67</strong></div>
+                    <div class="stat">Favorites<strong>8</strong></div>
+                    <div class="stat">Storage<strong>48%</strong></div>
+                </div>
+
+                <h2 id="files">My Files</h2>
+
+                <table>
+                    <tr>
+                        <th>Name</th>
+                        <th>Type</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                    </tr>
+                    <tr>
+                        <td>Project_Report.pdf</td>
+                        <td>PDF</td>
+                        <td>Completed</td>
+                        <td>21 Aug 2026</td>
+                    </tr>
+                    <tr>
+                        <td>College_ID.png</td>
+                        <td>Image</td>
+                        <td>Completed</td>
+                        <td>20 Aug 2026</td>
+                    </tr>
+                    <tr>
+                        <td>Notes.pdf</td>
+                        <td>PDF</td>
+                        <td>Processing</td>
+                        <td>20 Aug 2026</td>
+                    </tr>
+                </table>
+
+                <br>
+
+                <h2 id="history">Recent History</h2>
+                <div class="grid">
+                    <div class="card">Merge PDF - Completed</div>
+                    <div class="card">OCR - Completed</div>
+                    <div class="card">Background Removal - Completed</div>
+                </div>
+
+                <br>
+
+                <h2 id="favorites">Favorites</h2>
+                <p>Merge PDF, OCR and Chat With PDF</p>
+            </div>
+        </div>
+    </main>
+
+</body>
+
+</html>
